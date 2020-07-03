@@ -11,3 +11,9 @@ require('ts-node').register({
 
 // require() tests here!
 ```
+
+Then simply invoke floss normally:
+
+```bash
+floss -p test/index.js
+```
