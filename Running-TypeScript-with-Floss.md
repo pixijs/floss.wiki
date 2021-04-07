@@ -5,7 +5,7 @@ The package **[ts-node](https://npmjs.com/ts-node)** can be used to run test tha
 Register **ts-node** using the `--require` flag.
 
 ```
-floss --require ts-node/register --path test/index.ts
+floss -p test/index.ts --require ts-node/register
 ```
 
 ## Floss v3 and before
